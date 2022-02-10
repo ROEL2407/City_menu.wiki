@@ -1,0 +1,1 @@
+Font: ik heb inspiratie opgehaald voor het font uit de letters en cijfers van de Hebreeuwse taal.
